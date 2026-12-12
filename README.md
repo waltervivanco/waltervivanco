@@ -11,6 +11,6 @@ Modelos de mantenimiento predictivo y analítica de confiabilidad sobre telemetr
 Python (pandas, scikit-learn, PySpark) · SQL · Databricks · Azure · Power BI · FastAPI · SAP PM · Minitab
 
 **Proyectos**
-- [Detección de alto consumo en cargador WA1200](https://github.com/waltervivanco/prediccion-alto-consumo-wa1200) — flujo MLOps end-to-end sobre telemetría de motor, con API de inferencia. ROC AUC 0.85.
+- [Detección de alto consumo de combustible en equipo pesado](https://github.com/waltervivanco/prediccion-consumo-combustible-equipo-pesado) — flujo MLOps end-to-end sobre telemetría de motor, con API de inferencia. ROC AUC 0.85.
 
 [LinkedIn](https://www.linkedin.com/in/walter-orlando-vivanco-palacios)
